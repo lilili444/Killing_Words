@@ -35,6 +35,7 @@ class mosquito{
     show(){
         textAlign(CENTER,CENTER);
         textSize(10);
+        fill(0,0,0,100);
         text(this.text, this.x, this.y);
     }
 
